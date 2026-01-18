@@ -1,3 +1,4 @@
+library(DBI)
 get_db_con <- function() {
   DBI::dbConnect(
     RSQLite::SQLite(),
